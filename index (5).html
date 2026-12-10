@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>P Rajesh | MIS Executive</title>
+<meta name="claude:search" content="Cinematic dark red portfolio of P Rajesh, an MIS Executive in Bengaluru working with Salesforce CRM, Advanced Excel, Google Sheets and SQL. Opens with an animated title sequence, then a hero, about section with a hanging photo frame, services, lead funnel, skills, experience timeline and contact links.">
+<meta name="color-scheme" content="dark">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#050204;--panel:rgba(255,255,255,.04);--line:rgba(255,255,255,.12);--red:#e11d2e;--red2:#ff4d5a;--tx:#f5f1f1;--mut:#b9aeb0;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-behavior:smooth;scroll-padding-top:90px;color-scheme:dark}
+body{margin:0;background:radial-gradient(ellipse at 15% 0%,#2a0508 0,var(--bg) 55%) fixed;color:var(--tx);font-family:'Space Grotesk',system-ui,sans-serif;line-height:1.6;overflow-x:hidden}
+body.lock{overflow:hidden;height:100vh}
+canvas#fx{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
+#glow{position:fixed;left:0;top:0;width:420px;height:420px;margin:-210px 0 0 -210px;background:radial-gradient(circle,rgba(225,29,46,.16),transparent 65%);z-index:0;pointer-events:none;transition:transform .15s}
+#bar{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--red),var(--red2));z-index:60;box-shadow:0 0 12px var(--red)}
+main,nav,footer{position:relative;z-index:1}
+h1,h2,h3{font-family:'Syne','Space Grotesk',sans-serif;margin:0;line-height:1}
+a{color:inherit;text-decoration:none}
+a:focus-visible,button:focus-visible{outline:2px solid var(--red2);outline-offset:3px}
+/* intro */
+#intro{position:fixed;inset:0;z-index:100;display:grid;place-items:center;pointer-events:all}
+#intro .pn{position:absolute;left:0;right:0;height:50.5%;background:#030102;transition:transform 1.1s cubic-bezier(.77,0,.18,1)}
+#intro .t{top:0}#intro .b{bottom:0}
+#intro.open .t{transform:translateY(-101%)}#intro.open .b{transform:translateY(101%)}
+#intro.open .core{opacity:0;transition:opacity .3s}
+#intro.done{display:none}
+.core{position:relative;text-align:center;z-index:2}
+.beam{height:2px;width:0;margin:0 auto;background:linear-gradient(90deg,transparent,var(--red2),transparent);box-shadow:0 0 30px 6px rgba(225,29,46,.7);animation:beam 1.2s .2s cubic-bezier(.2,.8,.2,1) forwards}
+@keyframes beam{to{width:min(80vw,640px)}}
+.ttl{font-family:Syne,sans-serif;font-weight:800;font-size:clamp(2.6rem,11vw,7rem);letter-spacing:.04em;margin:22px 0 8px;display:flex;justify-content:center;gap:.02em}
+.ttl span{opacity:0;transform:translateY(60%) scale(1.3);filter:blur(14px);animation:ltr .8s cubic-bezier(.2,.8,.2,1) forwards}
+@keyframes ltr{to{opacity:1;transform:none;filter:none}}
+.sb{color:var(--red2);letter-spacing:.35em;font-size:.8rem;font-weight:700;opacity:0;animation:fade .8s 1.7s forwards}
+.pc{margin-top:26px;font-family:Syne,sans-serif;color:var(--mut);font-size:.9rem;opacity:0;animation:fade .5s 1s forwards}
+@keyframes fade{to{opacity:1}}
+.skip{position:absolute;bottom:28px;right:28px;z-index:3;background:none;border:1px solid var(--line);color:var(--mut);padding:8px 16px;border-radius:999px;cursor:pointer;font:inherit;font-size:.8rem}
+/* nav */
+nav{position:sticky;top:12px;margin:12px auto 0;width:min(1120px,92%);display:flex;justify-content:space-between;align-items:center;padding:12px 22px;border:1px solid var(--line);border-radius:18px;background:rgba(10,4,6,.72);backdrop-filter:blur(14px);z-index:10;transform:translateY(-120%);opacity:0;transition:.9s .3s cubic-bezier(.2,.8,.2,1)}
+.go nav{transform:none;opacity:1}
+.logo{font-family:Syne,sans-serif;font-weight:800;font-size:1.2rem}.logo b{color:var(--red)}
+.links{display:flex;gap:24px;color:var(--mut);font-size:.9rem;font-weight:500}
+.links a{position:relative}.links a::after{content:"";position:absolute;left:0;bottom:-4px;height:2px;width:100%;background:var(--red);transform:scaleX(0);transform-origin:left;transition:.3s}
+.links a:hover{color:#fff}.links a:hover::after{transform:none}
+.btn{display:inline-block;padding:12px 24px;border-radius:999px;font-weight:700;font-size:.95rem;border:1px solid var(--line);transition:.25s}
+.btn.red{background:var(--red);border-color:var(--red);color:#fff}.btn.red:hover{background:var(--red2);box-shadow:0 0 30px rgba(225,29,46,.6);transform:translateY(-2px)}
+.btn.ghost:hover{border-color:var(--red2);transform:translateY(-2px)}
+section{width:min(1120px,92%);margin:0 auto;padding:100px 0 24px}
+/* hero */
+.hero{min-height:92vh;padding-top:30px;display:grid;grid-template-columns:1.15fr .85fr;gap:30px;align-items:center}
+.hero small{color:var(--red2);font-weight:700;letter-spacing:.14em}
+.hero h1{font-size:clamp(3.4rem,10.5vw,8.6rem);letter-spacing:-.02em;margin:18px 0 14px;text-transform:uppercase}
+.hero h1 span{display:block;overflow:hidden;padding-bottom:.06em}.hero h1 em{display:block;font-style:normal;transform:translateY(110%);transition:transform 1s cubic-bezier(.2,.8,.2,1)}
+.go .hero h1 em{transform:none}.go .hero h1 span:nth-child(2) em{transition-delay:.15s}
+.role{font-size:clamp(1.1rem,2.4vw,1.6rem);font-weight:700}.role i{color:var(--red);font-style:normal;margin:0 8px}
+.tag{color:var(--mut);max-width:520px;margin:14px 0 30px;font-size:1.1rem}
+.cta{display:flex;gap:14px;flex-wrap:wrap}
+.hi{opacity:0;transform:translateY(26px);transition:1s cubic-bezier(.2,.8,.2,1)}.go .hi{opacity:1;transform:none}
+.stage{position:relative;aspect-ratio:4/5;max-height:640px;width:100%;opacity:0;transform:scale(.9) translateX(40px);transition:1.3s .5s cubic-bezier(.2,.8,.2,1)}
+.go .stage{opacity:1;transform:none}
+.shape{position:absolute;inset:0;clip-path:polygon(14% 0,100% 0,100% 86%,86% 100%,0 100%,0 14%);background:radial-gradient(circle at 55% 35%,#ff2a3a 0,#8a0b17 38%,#1a0306 75%);overflow:hidden}
+.shape svg.x{position:absolute;inset:0;width:100%;height:100%}
+.ph{position:absolute;inset:0;display:grid;place-items:center;align-content:center;gap:10px;color:rgba(255,255,255,.7);text-align:center;font-size:.85rem;letter-spacing:.2em}
+.ph svg{width:46%;opacity:.55}
+.ring{position:absolute;inset:-14px;border:1px solid rgba(255,77,90,.35);clip-path:polygon(14% 0,100% 0,100% 86%,86% 100%,0 100%,0 14%);animation:pulse 3.5s ease-in-out infinite}
+@keyframes pulse{50%{opacity:.25;transform:scale(1.03)}}
+/* headings */
+h2{font-size:clamp(2.4rem,7vw,5rem);text-transform:uppercase;margin-bottom:12px}
+h2::after{content:"";display:block;width:0;height:5px;background:var(--red);border-radius:4px;margin-top:16px;transition:width 1s .3s cubic-bezier(.2,.8,.2,1)}
+.on h2::after{width:110px}.contact.on h2::after{margin-inline:auto}
+.sub{color:var(--red2);font-weight:700;letter-spacing:.2em;font-size:.82rem;margin-bottom:10px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:24px;padding:28px;backdrop-filter:blur(6px);transition:transform .2s,border-color .25s,box-shadow .25s}
+.card:hover{border-color:var(--red);box-shadow:0 0 34px rgba(225,29,46,.22)}
+/* about */
+.ab{display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:center}
+.ab .card{background:linear-gradient(135deg,rgba(225,29,46,.22),rgba(30,3,7,.55));padding:40px}
+.ab p{font-size:1.3rem;color:#eadfe0;margin:0}
+.frame-w{position:relative;display:flex;justify-content:center;padding-top:110px}
+.strings{position:absolute;top:0;left:50%;width:min(360px,90%);height:130px;transform:translateX(-50%)}
+.frame{width:min(360px,90%);aspect-ratio:4/4.6;border:10px solid #2a2326;border-radius:22px;background:#0d0709;box-shadow:0 20px 60px rgba(225,29,46,.25),inset 0 0 0 2px #444;position:relative;overflow:hidden;transform-origin:50% -80px;animation:sw 6s ease-in-out infinite}
+@keyframes sw{0%,100%{transform:rotate(-1.6deg)}50%{transform:rotate(1.6deg)}}
+.frame .ph{background:linear-gradient(160deg,#1c0b0e,#090304)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;margin-top:40px}
+.stat b{display:block;font-family:Syne,sans-serif;font-size:3rem;color:#fff}.stat span{color:var(--mut)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px;margin-top:36px}
+.grid h3{font-size:1.25rem;margin-bottom:10px}.grid p{color:var(--mut);margin:0}
+.funnel{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin-top:36px}
+.funnel div{padding:26px 10px;text-align:center;font-weight:700;border-radius:14px;background:linear-gradient(135deg,rgba(225,29,46,var(--o)),rgba(60,0,6,.6));border:1px solid var(--line);transform:scaleY(.2);opacity:0;transform-origin:bottom;transition:.7s cubic-bezier(.2,.8,.2,1)}
+.on .funnel div{transform:none;opacity:1}
+.fn{color:var(--mut);margin-top:14px}
+.skills{margin-top:36px;display:grid;gap:22px}
+.bar label{display:flex;justify-content:space-between;gap:12px;font-weight:500;margin-bottom:8px}.bar label span+span{color:var(--mut);font-size:.9rem}
+.bar div{height:10px;background:rgba(255,255,255,.08);border-radius:8px;overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--red),var(--red2));border-radius:8px;transition:width 1.5s .3s cubic-bezier(.2,.8,.2,1);box-shadow:0 0 14px var(--red)}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}
+.chips span{padding:8px 16px;border:1px solid var(--line);border-radius:999px;color:var(--mut);font-size:.9rem;transition:.25s}.chips span:hover{border-color:var(--red2);color:#fff;transform:translateY(-3px)}
+.tl{margin-top:36px;padding-left:28px;display:grid;gap:26px;position:relative}
+.tl::before{content:"";position:absolute;left:0;top:0;bottom:0;width:2px;background:var(--red);transform:scaleY(0);transform-origin:top;transition:transform 1.6s cubic-bezier(.5,0,.2,1)}.on .tl::before{transform:none}
+.tl .card{position:relative}.tl .card::before{content:"";position:absolute;left:-37px;top:34px;width:14px;height:14px;border-radius:50%;background:var(--red);box-shadow:0 0 16px var(--red)}
+.tl h3{font-size:1.4rem}.when{color:var(--red2);font-weight:700;font-size:.9rem;margin:6px 0 12px}
+.tl ul{margin:0;padding-left:20px;color:var(--mut)}.tl li{margin:5px 0}
+.contact{text-align:center;padding-bottom:60px}
+.contact p{color:var(--mut);max-width:520px;margin:0 auto 30px;font-size:1.1rem}
+.cl{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;max-width:900px;margin:0 auto}
+.cl a{display:block;text-align:left}.cl small{color:var(--red2);font-weight:700}.cl span{display:block;word-break:break-all;margin-top:4px}
+footer{text-align:center;color:var(--mut);padding:30px 0 40px;font-size:.85rem}
+/* scroll reveal */
+.rv{opacity:0;transform:translateY(50px);transition:opacity .9s,transform .9s cubic-bezier(.2,.8,.2,1)}
+.rv.l{transform:translateX(-70px)}.rv.r{transform:translateX(70px)}.rv.z{transform:scale(.85)}
+.rv.on{opacity:1;transform:none}
+[data-st]>*{opacity:0;transform:translateY(40px) scale(.96);transition:opacity .7s,transform .7s cubic-bezier(.2,.8,.2,1),border-color .25s,box-shadow .25s;transition-delay:var(--d,0s)}
+.on[data-st]>*,.on [data-st]>*{opacity:1;transform:none}
+@media(max-width:860px){.links{display:none}.hero,.ab{grid-template-columns:1fr}.stage{max-width:420px;margin:0 auto}.funnel{grid-template-columns:1fr}.tl{padding-left:20px}.tl .card::before{left:-29px}.ab .card{padding:28px}}
+@media(prefers-reduced-motion:reduce){*{animation-duration:.01s!important;transition-duration:.01s!important}}
+</style>
+</head>
+<body class="lock">
+<div id="bar"></div><div id="glow"></div>
+<canvas id="fx" aria-hidden="true"></canvas>
+
+<div id="intro" role="presentation">
+<div class="pn t"></div><div class="pn b"></div>
+<div class="core"><div class="beam"></div><div class="ttl" id="ttl" aria-label="P Rajesh"></div><div class="sb">MIS EXECUTIVE</div><div class="pc" id="pc">0</div></div>
+<button class="skip" id="skip">Skip intro</button>
+</div>
+
+<nav>
+<a class="logo" href="#top"><b>P</b>RAJESH.</a>
+<div class="links"><a href="#about">About</a><a href="#work">Services</a><a href="#funnel">Funnel</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#contact">Contact</a></div>
+<a class="btn red" href="#contact">Let’s talk</a>
+</nav>
+
+<main id="top">
+<section class="hero">
+<div>
+<small class="hi" style="transition-delay:.5s">DATA STORYTELLER • MIS EXECUTIVE</small>
+<h1 aria-label="P Rajesh"><span><em>P</em></span><span><em>Rajesh</em></span></h1>
+<div class="role hi" style="transition-delay:.9s">MIS EXECUTIVE</div>
+<p class="tag hi" style="transition-delay:1.05s">Turning raw lead data into reports that make teams move faster.</p>
+<div class="cta hi" style="transition-delay:1.2s"><a class="btn red" href="#experience">Explore my work</a><a class="btn ghost" href="#contact">Get in touch</a></div>
+</div>
+<div class="stage" id="stage">
+<div class="ring"></div>
+<div class="shape">
+<svg class="x" viewBox="0 0 100 125" preserveAspectRatio="none"><path d="M0 0L100 125M100 0L0 125" stroke="rgba(255,255,255,.14)" stroke-width=".6" fill="none"/></svg>
+<!-- PHOTO SLOT: replace this .ph block with an <img> later -->
+<div class="ph"><svg viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="8" r="4.2"/><path d="M3.5 21c.6-4.6 4-7 8.5-7s7.9 2.4 8.5 7z"/></svg>PHOTO COMING SOON</div>
+</div>
+</div>
+</section>
+
+<section id="about">
+<div class="sub rv">THE STORY BEHIND THE NUMBERS</div>
+<div class="rv"><h2>About<br>P Rajesh.</h2></div>
+<div class="ab">
+<div class="card rv l"><p>I’m an MIS Executive with 10 months of hands-on experience in MIS reporting, CRM management and lead allocation. Before moving into data, I spent two years in sales, so I know how a lead behaves and what a sales team needs from a report. I work in Salesforce CRM, Advanced Excel, Power Query, Google Sheets and SQL, and every report I build is made to support a decision.</p></div>
+<div class="frame-w rv r">
+<svg class="strings" viewBox="0 0 360 130" fill="none"><path d="M180 6L40 124M180 6L320 124" stroke="rgba(255,255,255,.4)" stroke-width="1.5"/><circle cx="180" cy="6" r="6" fill="#bbb"/><circle cx="40" cy="124" r="5" fill="none" stroke="#aaa"/><circle cx="320" cy="124" r="5" fill="none" stroke="#aaa"/></svg>
+<div class="frame"><div class="ph"><svg viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="8" r="4.2"/><path d="M3.5 21c.6-4.6 4-7 8.5-7s7.9 2.4 8.5 7z"/></svg>PHOTO COMING SOON</div></div>
+</div>
+</div>
+<div class="stats" data-st>
+<div class="card stat"><b data-n="10">0</b><span>months as MIS Executive</span></div>
+<div class="card stat"><b data-n="2">0</b><span>years in sales before MIS</span></div>
+<div class="card stat"><b data-n="13">0</b><span>reporting and analysis tasks owned</span></div>
+<div class="card stat"><b data-n="2026">0</b><span>B.Com, CMR University</span></div>
+</div>
+</section>
+
+<section id="work">
+<div class="sub rv">SERVICES</div><div class="rv"><h2>What I do.</h2></div>
+<div class="grid" data-st>
+<div class="card"><h3>MIS reporting</h3><p>Daily, weekly and monthly reports for management and sales teams, broken down by week, month, university and counsellor.</p></div>
+<div class="card"><h3>Lead allocation</h3><p>Assigning leads to sales and counselling teams based on business requirements, tracked in Salesforce CRM.</p></div>
+<div class="card"><h3>Dashboards</h3><p>Excel and Google Sheets dashboards that monitor performance, KPIs and conversions in one view.</p></div>
+<div class="card"><h3>Lead source analysis</h3><p>Comparing web leads, partner leads and referrals to find which sources perform and where the gaps are.</p></div>
+<div class="card"><h3>Data cleaning</h3><p>Validation, reconciliation and duplicate checks so every number in a report can be trusted.</p></div>
+<div class="card"><h3>SQL analysis</h3><p>Querying, filtering, grouping and aggregating lead data with joins, CASE and subqueries.</p></div>
+</div>
+</section>
+
+<section id="funnel" class="rv">
+<div class="sub">THE JOURNEY I TRACK</div><h2>Lead to admission.</h2>
+<div class="funnel" data-st>
+<div style="--o:.9">Lead generation</div><div style="--o:.75">Registration</div><div style="--o:.6">Conversion</div><div style="--o:.45">Admission</div><div style="--o:.3">Drop-offs and pending</div>
+</div>
+<p class="fn">I follow every lead through these stages and report on registrations, conversions, admissions, pending cases and drop-offs.</p>
+</section>
+
+<section id="skills" class="rv z">
+<div class="sub">TOOLKIT</div><h2>My arsenal.</h2>
+<div class="card skills">
+<div class="bar"><label><span>Advanced Excel</span><span>Pivot tables, Power Query, XLOOKUP</span></label><div><i data-w="92"></i></div></div>
+<div class="bar"><label><span>Salesforce CRM</span><span>Leads, assignment, pipeline</span></label><div><i data-w="88"></i></div></div>
+<div class="bar"><label><span>Google Sheets</span><span>QUERY, FILTER, IMPORTRANGE</span></label><div><i data-w="88"></i></div></div>
+<div class="bar"><label><span>SQL</span><span>Intermediate</span></label><div><i data-w="72"></i></div></div>
+</div>
+<div class="chips" data-st><span>SUMIFS</span><span>COUNTIFS</span><span>VLOOKUP</span><span>INDEX-MATCH</span><span>Pivot charts</span><span>GROUP BY</span><span>JOINs</span><span>KPI tracking</span><span>Funnel analysis</span><span>Data validation</span></div>
+</section>
+
+<section id="experience" class="rv">
+<div class="sub">CAREER</div><h2>Experience.</h2>
+<div class="tl" data-st>
+<div class="card"><h3>MIS Executive, Megaryse Educntr</h3><div class="when">February 2026 to present · 10 months</div><ul>
+<li>Manage and analyse lead data in Salesforce CRM and internal reporting systems.</li>
+<li>Allocate leads to sales and counselling teams based on business needs.</li>
+<li>Prepare daily, weekly and monthly MIS reports, with counsellor-wise, university-wise and lead-source-wise views.</li>
+<li>Build Excel and Google Sheets dashboards to monitor performance.</li>
+<li>Clean, validate and reconcile data to keep reports accurate.</li>
+<li>Support management with reports and insights for decisions.</li></ul></div>
+<div class="card"><h3>Senior Sales Executive, Foundit</h3><div class="when">November 2023 to October 2025</div><ul>
+<li>Managed the sales cycle from lead generation and qualification to conversion.</li>
+<li>Achieved monthly sales and conversion targets.</li>
+<li>Kept lead and customer records in CRM and maintained follow-up schedules.</li>
+<li>Worked with internal teams for smooth customer onboarding.</li></ul></div>
+</div>
+</section>
+
+<section id="edu" class="rv">
+<div class="sub">EDUCATION</div><h2>Learning.</h2>
+<div class="card"><h3>B.Com, CMR University</h3><div class="when">2026</div></div>
+</section>
+
+<section id="contact" class="contact rv z">
+<div class="sub">CONTACT</div><h2>Let’s talk data.</h2>
+<p>Hiring for an MIS Executive or reporting role? Send me a message.</p>
+<div class="cl" data-st>
+<a class="card" href="mailto:Rajeshjino980@gmail.com"><small>Email</small><span>Rajeshjino980@gmail.com</span></a>
+<a class="card" href="tel:+918618205244"><small>Phone</small><span>86182 05244</span></a>
+<a class="card" href="https://www.linkedin.com/in/rajesh-p-92bb59215" target="_blank" rel="noopener"><small>LinkedIn</small><span>Rajesh P</span></a>
+</div>
+</section>
+</main>
+<footer>© 2026 P Rajesh · Bengaluru, Karnataka</footer>
+
+<script>
+(function(){
+var B=document.body,calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+/* intro */
+var ttl=document.getElementById('ttl'),pc=document.getElementById('pc'),intro=document.getElementById('intro'),ended=false;
+'P RAJESH'.split('').forEach(function(ch,i){var s=document.createElement('span');s.textContent=ch===' '?'\u00a0':ch;s.style.animationDelay=(.5+i*.09)+'s';ttl.appendChild(s)});
+var t0=performance.now();
+(function c(n){if(ended)return;var k=Math.min((n-t0)/2600,1);pc.textContent=Math.round(k*100);if(k<1)requestAnimationFrame(c)})(t0);
+function end(){if(ended)return;ended=true;intro.classList.add('open');setTimeout(function(){B.classList.remove('lock');B.classList.add('go');},500);setTimeout(function(){intro.classList.add('done')},1300)}
+setTimeout(end,calm?200:3300);
+document.getElementById('skip').onclick=end;
+/* particles */
+var c=document.getElementById('fx'),x=c.getContext('2d'),P=[],W,H;
+function rs(){W=c.width=innerWidth;H=c.height=innerHeight}rs();addEventListener('resize',rs);
+for(var i=0;i<70;i++)P.push({x:Math.random()*1e4,y:Math.random()*1e4,r:Math.random()*3+.6,s:Math.random()*.3+.05,a:Math.random()*6});
+(function d(){x.clearRect(0,0,W,H);P.forEach(function(p){if(!calm){p.y-=p.s;p.a+=.01}
+var px=p.x%W,py=((p.y%H)+H)%H,al=.35+.35*Math.sin(p.a),g=x.createRadialGradient(px,py,0,px,py,p.r*5);
+g.addColorStop(0,'rgba(255,60,70,'+al+')');g.addColorStop(1,'rgba(255,60,70,0)');x.fillStyle=g;x.beginPath();x.arc(px,py,p.r*5,0,7);x.fill()});requestAnimationFrame(d)})();
+/* cursor glow, scroll bar */
+var gl=document.getElementById('glow'),br=document.getElementById('bar');
+addEventListener('pointermove',function(e){gl.style.transform='translate('+e.clientX+'px,'+e.clientY+'px)'});
+addEventListener('scroll',function(){var h=document.documentElement;br.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%'},{passive:true});
+/* stage parallax */
+var st=document.getElementById('stage');
+addEventListener('pointermove',function(e){if(calm)return;var dx=e.clientX/innerWidth-.5,dy=e.clientY/innerHeight-.5;st.style.transform='perspective(900px) rotateY('+dx*8+'deg) rotateX('+(-dy*8)+'deg)'});
+/* reveal */
+document.querySelectorAll('[data-st]').forEach(function(s){Array.prototype.forEach.call(s.children,function(k,i){k.style.setProperty('--d',(i*.12)+'s')})});
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;var t=e.target;t.classList.add('on');
+t.querySelectorAll('[data-n]').forEach(function(n){var v=+n.dataset.n,s=performance.now();(function f(now){var k=Math.min((now-s)/1400,1);n.textContent=Math.round(v*k);if(k<1)requestAnimationFrame(f)})(s)});
+t.querySelectorAll('[data-w]').forEach(function(b){b.style.width=b.dataset.w+'%'});io.unobserve(t)})},{threshold:.12});
+document.querySelectorAll('.rv,[data-st]').forEach(function(s){io.observe(s)});
+/* card tilt */
+if(matchMedia('(hover:hover)').matches&&!calm)document.querySelectorAll('.grid .card,.cl .card').forEach(function(k){
+k.addEventListener('pointermove',function(e){var r=k.getBoundingClientRect(),dx=(e.clientX-r.left)/r.width-.5,dy=(e.clientY-r.top)/r.height-.5;k.style.transform='perspective(700px) rotateY('+dx*8+'deg) rotateX('+(-dy*8)+'deg) translateY(-4px)'});
+k.addEventListener('pointerleave',function(){k.style.transform=''})});
+})();
+</script>
+</body>
+</html>
